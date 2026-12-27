@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T12:17:24.554739+00:00",
+  "generated_at_utc": "2026-12-27T12:31:42.233471+00:00",
   "dataset": "MADRID2",
   "species": "NO2",
   "dataset_species": "MADRID2-NO2",
@@ -14,12 +14,14 @@
   "save_intermediate_netcdf": false,
   "bands_per_day": 24,
   "days_found": 3,
-  "days_complete": 0,
+  "days_complete": 1,
   "days_incomplete": 2,
-  "tifs_written": 0,
-  "tifs_skipped_existing": 1,
+  "tifs_written": 1,
+  "tifs_skipped_existing": 0,
   "ttf_deleted": 24,
-  "complete_days": [],
+  "complete_days": [
+    "2026-12-26"
+  ],
   "incomplete_days": [
     {
       "day": "2026-12-25",
@@ -54,7 +56,7 @@
       "count": 23
     },
     {
-      "day": "2026-12-26",
+      "day": "2026-12-27",
       "present_hours": [
         0,
         1,
@@ -86,38 +88,38 @@
       "count": 13
     }
   ],
-  "written_files": [],
-  "written_netcdf_files": [],
-  "skipped_existing": [
-    "data/MADRID2-NO2/time-tifs/2026-12-24.tif"
+  "written_files": [
+    "data/MADRID2-NO2/time-tifs/2026-12-26.tif"
   ],
+  "written_netcdf_files": [],
+  "skipped_existing": [],
   "deleted_ttf_files": [
-    "data/MADRID2-NO2/time-slices/2026-12-24--00-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--01-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--02-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--03-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--04-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--05-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--06-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--07-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--08-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--09-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--10-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--11-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--12-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--13-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--14-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--15-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--16-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--17-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--18-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--19-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--20-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--21-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--22-00-00.ttf",
-    "data/MADRID2-NO2/time-slices/2026-12-24--23-00-00.ttf"
+    "data/MADRID2-NO2/time-slices/2026-12-26--00-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--01-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--02-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--03-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--04-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--05-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--06-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--07-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--08-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--09-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--10-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--11-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--12-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--13-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--14-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--15-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--16-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--17-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--18-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--19-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--20-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--21-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--22-00-00.ttf",
+    "data/MADRID2-NO2/time-slices/2026-12-26--23-00-00.ttf"
   ],
   "failed_days": [],
-  "cogs_written": 0,
-  "cogs_skipped_existing": 1
+  "cogs_written": 1,
+  "cogs_skipped_existing": 0
 }
